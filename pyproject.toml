@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "rahuketu"
+version = "0.1.0"
+description = "Zero-free encoding framework: signed bijective numeration (Rahu) and arithmetic coding (Ketu)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Ramakrishnan", email = "human@setc.dev" }]
+keywords = ["encoding", "bijective-numeration", "arithmetic-coding", "rahuketu"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[project.urls]
+Homepage = "https://github.com/DecipherPunk/rahuketu"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rahuketu"]
+
+[tool.ruff]
+line-length = 100

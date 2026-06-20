@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "rahuketu: a zero-free encoding framework"
+authors:
+  - family-names: Ramakrishnan
+    email: human@setc.dev
+    orcid: "https://orcid.org/0009-0006-0905-7275"
+version: 0.1.0
+license: Apache-2.0
+repository-code: "https://github.com/DecipherPunk/rahuketu"
+keywords:
+  - encoding
+  - bijective-numeration
+  - arithmetic-coding
